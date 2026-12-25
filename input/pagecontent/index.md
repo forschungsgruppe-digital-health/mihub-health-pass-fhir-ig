@@ -16,6 +16,7 @@ Diese Fassung enthält nur das Gerüst und noch keine fachlichen Profile.
 | Seite | Inhalt |
 | --- | --- |
 | [Umsetzungshinweise](guidance.html) | Regeln, die für alle Profile gelten |
+| [Vorarbeiten und Abgrenzung](related-work.html) | verwandte Spezifikationen und Anknüpfungspunkte |
 | [Profile](profiles.html), [Extensions](extensions.html), [Logische Modelle](logical-models.html) | Datenformat |
 | [Terminologien und Lizenzen](terminology.html) | ValueSets, CodeSystems und die Lizenzen der Herausgeber |
 | [Schnittstellen](interfaces.html) | Akteure, CapabilityStatements, Operationen |

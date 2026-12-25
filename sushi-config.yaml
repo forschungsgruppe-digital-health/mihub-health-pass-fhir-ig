@@ -55,6 +55,8 @@ pages:
     title: Startseite
   guidance.md:
     title: Umsetzungshinweise
+  related-work.md:
+    title: Vorarbeiten und Abgrenzung
   profiles.md:
     title: Profile
   extensions.md:

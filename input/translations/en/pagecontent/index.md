@@ -16,6 +16,7 @@ This version contains the skeleton only and no clinical profiles yet.
 | Page | Content |
 | --- | --- |
 | [Guidance](guidance.html) | rules that apply to all profiles |
+| [Related work and delimitation](related-work.html) | related specifications and points of contact |
 | [Profiles](profiles.html), [Extensions](extensions.html), [Logical models](logical-models.html) | data format |
 | [Terminologies and licences](terminology.html) | value sets, code systems and the licences of their publishers |
 | [Interfaces](interfaces.html) | actors, capability statements, operations |
