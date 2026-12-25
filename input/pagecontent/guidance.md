@@ -11,8 +11,7 @@ Ressourcen dieses Leitfadens tragen Kennungen der Form `mihub-<art>-<modul>-<nam
 
 ### Bezug zu anderen Spezifikationen
 
-> [TODO: Abhängigkeiten nennen (zum Beispiel Basisprofile DE, ISiK, MII-Kerndatensatz) und sagen, wovon abgeleitet und was nur zugeordnet wird.]
-{: .ig-highlight .ig-highlight-grey}
+Dieser Leitfaden hat noch keine Abhängigkeiten, weil er noch keine fachlichen Profile enthält. Ein Paket wird erst dann eine Abhängigkeit, wenn ein Profil dieses Leitfadens von einem seiner Profile ableitet. Die Seite [Vorarbeiten und Abgrenzung](related-work.html) beschreibt verwandte Spezifikationen und mögliche Anknüpfungspunkte.
 
 ### Abhängigkeiten
 

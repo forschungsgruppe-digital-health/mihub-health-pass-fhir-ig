@@ -11,8 +11,7 @@ Resources of this guide carry identifiers of the form `mihub-<kind>-<module>-<na
 
 ### Relation to other specifications
 
-> [TODO: Name the dependencies (for example German base profiles, ISiK, MII core data set) and say what is derived from and what is only mapped.]
-{: .ig-highlight .ig-highlight-grey}
+This guide has no dependencies yet, because it does not contain clinical profiles yet. A package becomes a dependency only when a profile of this guide derives from one of its profiles. The page [Related work and delimitation](related-work.html) describes related specifications and possible points of contact.
 
 ### Dependencies
 
