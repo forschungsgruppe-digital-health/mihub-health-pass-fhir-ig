@@ -1,0 +1,22 @@
+# Machine-readable licence map (REUSE Specification 3.3, https://reuse.software).
+version = 1
+SPDX-PackageName = "mihub-health-pass-fhir-ig"
+SPDX-PackageSupplier = "Forschungsgruppe Digital Health, Technische Universität Dresden <digital-health@tu-dresden.de>"
+SPDX-PackageDownloadLocation = "https://github.com/forschungsgruppe-digital-health/mihub-health-pass-fhir-ig"
+
+# Content of the guide. The licence is open, see LICENSE.
+[[annotations]]
+path = ["**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Forschungsgruppe Digital Health, Technische Universität Dresden"
+SPDX-License-Identifier = "LicenseRef-Undecided"
+
+# Tooling and repository files that come from mihub-fhir-ig-template.
+[[annotations]]
+path = ["scripts/**", ".github/**", "docs/build.md", "docs/conventions.md", "docs/workflows.md"]
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2026 Forschungsgruppe Digital Health, Technische Universität Dresden",
+  "Derived in part from: Medical Informatics Initiative, mii-kds-module-template v1.0.3, CC BY 4.0",
+]
+SPDX-License-Identifier = "CC-BY-4.0"

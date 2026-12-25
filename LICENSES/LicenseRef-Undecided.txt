@@ -1,0 +1,9 @@
+The licence of the content of this guide has not been decided yet. Until the
+maintainers publish a decision, all rights are reserved and no licence is
+granted for it.
+
+Copyright 2026 Forschungsgruppe Digital Health, Technische Universität Dresden.
+
+Files that come from mihub-fhir-ig-template are licensed under the Creative
+Commons Attribution 4.0 International licence. REUSE.toml maps the licences to
+the files, LICENSES/CC-BY-4.0.txt holds the text of that licence.
