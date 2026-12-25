@@ -1,3 +1,6 @@
+> **Preview, not the state of `main`.** This build shows two profiles that derive from CPG-on-FHIR 2.0.0. Start here: [CPG preview](cpg.html).
+{: .ig-highlight .ig-highlight-grey}
+
 This is the **Health Pass FHIR Implementation Guide** of the MiHUB project. The guide is a draft and is not approved for use in patient care.
 
 The health pass brings together important health information of a person continuously and can be exported as a document. Three parts are planned:

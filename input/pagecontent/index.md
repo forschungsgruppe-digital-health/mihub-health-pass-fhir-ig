@@ -1,3 +1,6 @@
+> **Vorschau, nicht der Stand von `main`.** Dieser Build zeigt zwei Profile auf Grundlage von CPG-on-FHIR 2.0.0. Einstieg: [CPG-Vorschau](cpg.html).
+{: .ig-highlight .ig-highlight-grey}
+
 Dies ist der **FHIR-Implementierungsleitfaden für den Gesundheitspass** des Projekts MiHUB. Der Leitfaden ist ein Entwurf und nicht für den Einsatz in der Versorgung freigegeben.
 
 Der Gesundheitspass führt wichtige Gesundheitsinformationen einer Person fortlaufend zusammen und lässt sich als Dokument exportieren. Geplant sind drei Teile:

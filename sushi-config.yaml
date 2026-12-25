@@ -37,7 +37,10 @@ jurisdiction: urn:iso:std:iso:3166#DE "Germany"
 # Modules of the MII core data set are allowed as package dependencies. Do not
 # copy files from their repositories. See docs/adr/0001 in
 # mihub-fhir-ig-template.
-dependencies: {}
+#   hl7.fhir.uv.cpg 2.0.0 (licence CC0-1.0, https://packages.fhir.org/hl7.fhir.uv.cpg,
+#   read 2026-12-25): preview only. Not a dependency on the branch main.
+dependencies:
+  hl7.fhir.uv.cpg: 2.0.0
 
 parameters:
   # German is the default language. English is a complete translation.
@@ -53,6 +56,8 @@ parameters:
 pages:
   index.md:
     title: Startseite
+  cpg.md:
+    title: CPG-Vorschau
   guidance.md:
     title: Umsetzungshinweise
   profiles.md:
