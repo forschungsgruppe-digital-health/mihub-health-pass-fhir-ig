@@ -6,8 +6,8 @@ The English version is maintained by hand in the repository:
 | --- | --- |
 | Pages | [`input/translations/en/pagecontent/`]({{site.data.repo.url}}/tree/{{site.data.repo.branch}}/input/translations/en/pagecontent), one file per page with the same name |
 | Menu | `input/translations/en/includes/menu.xml` |
-| Titles of the IG and of the pages | `.po` file under `input/translations/en` |
-| Titles and descriptions of the artifacts | extension `translation` in the FSH sources |
+| Title and description of the IG, titles of the pages and of the artifacts, titles and descriptions of the examples | `.po` file under `input/translations/en` |
+| Titles and descriptions inside the artifacts | extension `translation` in the FSH sources |
 | Texts of the base template | catalogues of `fhir2.base.template` |
 
 A page without an English version appears in German under `/en/`. The convention check of the repository prevents that.

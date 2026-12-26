@@ -1,6 +1,6 @@
 Diese Seite ordnet Spezifikationen ein, die mit dem Gesundheitspass verwandt sind. Sie nennt je Spezifikation die Vorarbeit, die Abgrenzung zu diesem Leitfaden und einen möglichen Anknüpfungspunkt. Der Anknüpfungspunkt ist grün hervorgehoben.
 
-Die Einordnung ist ein Autorenentwurf und nicht fachlich geprüft. Versionen und Inhalte wurden am 25. Dezember 2026 an den veröffentlichten Paketen und Quellen gelesen. Der Leitfaden enthält noch keine fachlichen Profile. Alle Bezüge sind deshalb Vorschläge.
+Die Einordnung ist ein Autorenentwurf und nicht fachlich geprüft. Versionen und Inhalte wurden am 25. Dezember 2026 an den veröffentlichten Paketen und Quellen gelesen und am 26. Dezember 2026 erneut geprüft. Der Leitfaden enthält noch keine fachlichen Profile. Alle Bezüge sind deshalb Vorschläge.
 
 ### Stufen der Einbindung {#levels}
 
@@ -71,7 +71,7 @@ Spezifikationen zum Behandlungspfad ordnet der [Leitfaden für den Patientenpfad
 
 #### SMART Health Cards and Links {#smart-health-links}
 
-**Vorarbeit:** [SMART Health Cards and Links 1.0.0](https://packages2.fhir.org/packages/hl7.fhir.uv.smart-health-cards-and-links) von HL7 International beschreibt, wie Personen Gesundheitsdaten per QR-Code oder Link teilen, mit Ablaufzeit und optionalem Passcode.
+**Vorarbeit:** [SMART Health Cards and Links 1.0.0](https://packages2.fhir.org/packages/hl7.fhir.uv.smart-health-cards-and-links) von HL7 International beschreibt, wie Personen Gesundheitsdaten per QR-Code oder Link teilen, auf Wunsch mit Ablaufzeit und Passcode.
 
 **Abgrenzung:** Die Spezifikation regelt die Weitergabe und nicht den Inhalt.
 
