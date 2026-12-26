@@ -1,4 +1,4 @@
-Diese Seite beschreibt das Verhalten der Systeme: Akteure, CapabilityStatements, Suchparameter und Operationen. Das Datenformat steht auf den Seiten zu den Profilen. Geplant sind nur die Schnittstellen zum Patientenportal.
+Diese Fassung legt keine Schnittstelle fest. Es gibt keine Akteure, CapabilityStatements, Suchparameter und Operationen. Geplant sind die Schnittstellen zum Patientenportal.
 
-> [TODO: Akteure und ihre CapabilityStatements beschreiben oder die Seite entfernen, wenn der Leitfaden keine Schnittstelle festlegt.]
+> [TODO: Akteure und ihre CapabilityStatements beschreiben, sobald festliegt, welche Systeme Daten austauschen.]
 {: .ig-highlight .ig-highlight-grey}

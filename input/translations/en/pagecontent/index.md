@@ -36,7 +36,7 @@ Details are in the [AI usage disclosure](https://github.com/forschungsgruppe-dig
 | [Interfaces](interfaces.html) | actors, capability statements, operations |
 | [Examples](examples.html) | synthetic example instances |
 
-### Language
+### Language {#language-of-the-guide}
 
 The German text is binding. The English version is a complete translation, see [Translation information](translationinfo.html).
 

@@ -1,6 +1,6 @@
 This page places specifications that are related to the health pass. For each specification it names the existing work, the delimitation from this guide and a possible point of contact. The point of contact is highlighted in green.
 
-The assessment is an author draft and not clinically reviewed. Versions and content were read from the published packages and sources on 25 December 2026. This guide does not contain clinical profiles yet. All relationships are therefore proposals.
+The assessment is an author draft and not clinically reviewed. Versions and content were read from the published packages and sources on 25 December 2026 and checked again on 26 December 2026. This guide does not contain clinical profiles yet. All relationships are therefore proposals.
 
 ### Levels of integration {#levels}
 
@@ -71,7 +71,7 @@ The [guide for the lung cancer patient pathway](https://github.com/forschungsgru
 
 #### SMART Health Cards and Links {#smart-health-links}
 
-**Existing work:** [SMART Health Cards and Links 1.0.0](https://packages2.fhir.org/packages/hl7.fhir.uv.smart-health-cards-and-links) of HL7 International describes how people share health data by QR code or link, with an expiry time and an optional passcode.
+**Existing work:** [SMART Health Cards and Links 1.0.0](https://packages2.fhir.org/packages/hl7.fhir.uv.smart-health-cards-and-links) of HL7 International describes how people share health data by QR code or link, with an expiry time and a passcode if they want.
 
 **Delimitation:** The specification covers the sharing and not the content.
 

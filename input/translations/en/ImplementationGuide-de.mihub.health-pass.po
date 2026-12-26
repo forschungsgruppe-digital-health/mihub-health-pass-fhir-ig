@@ -9,6 +9,10 @@
 msgid "FHIR-Implementierungsleitfaden für den Gesundheitspass"
 msgstr "Health Pass FHIR Implementation Guide"
 
+#: ImplementationGuide.description
+msgid "Entwurf eines FHIR-R4-Implementierungsleitfadens für den Gesundheitspass des Projekts MiHUB. Mit KI erstellt, menschliches Review ausstehend. Nicht für den Einsatz in der Versorgung freigegeben."
+msgstr "Draft of a FHIR R4 implementation guide for the health pass of the MiHUB project. Created with AI, human review pending. Not approved for use in patient care."
+
 #: ImplementationGuide.definition.page.title
 msgid "Startseite"
 msgstr "Home"
@@ -24,6 +28,10 @@ msgstr "Related work and delimitation"
 #: ImplementationGuide.definition.page.title
 msgid "Profile"
 msgstr "Profiles"
+
+#: ImplementationGuide.definition.page.title
+msgid "Extensions"
+msgstr "Extensions"
 
 #: ImplementationGuide.definition.page.title
 msgid "Logische Modelle"
@@ -50,5 +58,25 @@ msgid "Änderungen"
 msgstr "Changes"
 
 #: ImplementationGuide.definition.page.title
+msgid "Downloads"
+msgstr "Downloads"
+
+#: ImplementationGuide.definition.page.title
 msgid "Hinweise zur Übersetzung"
 msgstr "Translation information"
+
+# Titles of the artifacts. Headings, breadcrumbs and the table of artifacts of
+# the English guide take them from here and not from the extension
+# "translation" of the artifact.
+
+#: ImplementationGuide.definition.resource.name
+msgid "Beispielpatient"
+msgstr "Example patient"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Beispielpatient Mustermann"
+msgstr "Example patient Mustermann"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Synthetisches Beispiel zum Beispielprofil."
+msgstr "Synthetic example of the example profile."

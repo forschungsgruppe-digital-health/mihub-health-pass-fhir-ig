@@ -1,4 +1,4 @@
-Diese Seite nennt die Codesysteme, die der Leitfaden verwendet, und die Bedingungen ihrer Herausgeber. Sie ist keine Rechtsauskunft.
+Diese Seite nennt die Codesysteme, die der Leitfaden verwenden soll, und die Bedingungen ihrer Herausgeber. Sie ist keine Rechtsauskunft.
 
 ### Grundsätze
 
@@ -7,7 +7,9 @@ Diese Seite nennt die Codesysteme, die der Leitfaden verwendet, und die Bedingun
 - Aus SNOMED CT verwendet der Leitfaden nur Codes des Global Patient Set.
 - Wer den Leitfaden umsetzt, braucht die Lizenzen, die die Herausgeber verlangen.
 
-### Verwendete Codesysteme
+### Vorgesehene Codesysteme
+
+Der Leitfaden enthält noch keine Codes aus externen Codesystemen. Die Tabelle nennt die Codesysteme, die für den Gesundheitspass infrage kommen, und die Bedingungen ihrer Herausgeber:
 
 | Codesystem | Herausgeber | Lizenz und Quelle | Was Umsetzende brauchen |
 | --- | --- | --- | --- |
@@ -16,12 +18,12 @@ Diese Seite nennt die Codesysteme, die der Leitfaden verwendet, und die Bedingun
 | ICD-10-GM | Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) im Auftrag des BMG | amtliches Werk nach § 5 Abs. 2 UrhG, Nutzung mit Änderungsverbot und Quellenangabe laut [Downloadbedingungen](https://www.bfarm.de/SharedDocs/Downloads/DE/Kodiersysteme/klassifikationen/icd-10-gm/_config/Downloadbedingungen_Anhang.html) | Bezug beim BfArM unter dessen Downloadbedingungen |
 | OPS | BfArM im Auftrag des BMG | Quellenangabe laut [Anhang zu den Downloadbedingungen](https://www.bfarm.de/SharedDocs/Downloads/DE/Kodiersysteme/klassifikationen/ops/_config/Downloadbedingungen_Anhang.html) | Bezug beim BfArM unter dessen Downloadbedingungen |
 | ICD-O-3 | Weltgesundheitsorganisation (WHO). Deutsche Ausgabe: BfArM im Auftrag des BMG | © WHO. Rechte an der deutschen Ausgabe beim BfArM. Quellenangabe laut [Anhang zu den Downloadbedingungen](https://www.bfarm.de/SharedDocs/Downloads/DE/Kodiersysteme/klassifikationen/icd-o-3/_config/Downloadbedingungen_Anhang.html) | Bezug beim BfArM unter dessen Downloadbedingungen |
-| TNM-Klassifikation maligner Tumoren | Union for International Cancer Control (UICC), verlegt bei Wiley | urheberrechtlich geschützt, keine offene Lizenz. Die UICC bietet keinen Hinweistext an. Wiedergabe von Inhalten nur mit Genehmigung ([Veröffentlichungen der UICC](https://www.uicc.org/what-we-do/sharing-knowledge/tnm/publications-and-resources), [Nutzungsbedingungen der UICC](https://www.uicc.org/terms-and-conditions)) | die gültige Auflage der Klassifikation. Der Leitfaden nennt nur Kategorien, keine Definitionen |
-| Lung-RADS® | American College of Radiology (ACR) | © ACR, alle Rechte vorbehalten, keine offene Lizenz. Nutzung über den Eigengebrauch hinaus nur mit Genehmigung des ACR ([Lung-RADS](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS), [Copyright and Trademark Information](https://www.acr.org/Legal)) | die Lung-RADS-Dokumente des ACR. Der Leitfaden nennt nur Kategorien, keine Kriterien |
+| TNM-Klassifikation maligner Tumoren | Union for International Cancer Control (UICC), verlegt bei Wiley | urheberrechtlich geschützt, keine offene Lizenz. Die UICC bietet keinen Hinweistext an. Wiedergabe von Inhalten nur mit Genehmigung ([Veröffentlichungen der UICC](https://www.uicc.org/what-we-do/sharing-knowledge/tnm/publications-and-resources), [Nutzungsbedingungen der UICC](https://www.uicc.org/terms-and-conditions)) | die gültige Auflage der Klassifikation. Der Leitfaden wird nur Kategorien nennen, keine Definitionen |
+| Lung-RADS® | American College of Radiology (ACR) | © ACR, alle Rechte vorbehalten, keine offene Lizenz. Nutzung über den Eigengebrauch hinaus nur mit Genehmigung des ACR ([Lung-RADS](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS), [Copyright and Trademark Information](https://www.acr.org/Legal)) | die Lung-RADS-Dokumente des ACR. Der Leitfaden wird nur Kategorien nennen, keine Kriterien |
 
 Stand der Angaben: 25.12.2026.
 
-> [TODO: Nicht verwendete Codesysteme streichen, weitere ergänzen. Lizenz und Quelle beim Herausgeber nachlesen und nicht aus dem Gedächtnis eintragen. Für TNM und Lung-RADS liegt keine Genehmigung der Herausgeber vor. ATC und Alpha-ID-SE sind noch nicht geprüft.]
+> [TODO: Codesysteme an die Profile anpassen, sobald es welche gibt. Für TNM und Lung-RADS liegt keine Genehmigung der Herausgeber vor. ATC und Alpha-ID-SE sind noch nicht geprüft.]
 {: .ig-highlight .ig-highlight-grey}
 
 ### Hinweise der Herausgeber
